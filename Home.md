@@ -1,6 +1,8 @@
 # 和訳対応表
-* qubit    量子ビット<br>
-* exercise    練習問題<br>
-* operation    演算<br>
-* linear algebra    線形代数<br>
-そのほか、「computer」などは「コンピューター」と「ー」をつける<br>
+* qubit    量子ビット
+* exercise    練習問題
+* operation    演算
+* linear algebra    線形代数
+そのほか、「computer」などは「コンピューター」と「ー」をつける
+* system: 量子力学やエネルギーの話は系で、違和感あったらシステム。デバイスやHWの話はシステム
+* superconducting: 超電導
