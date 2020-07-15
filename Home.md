@@ -7,3 +7,5 @@
 * system: 量子力学やエネルギーの話は系で、違和感あったらシステム。デバイスやHWの話はシステム
 * superconducting: 超電導
 * classical solution: 古典アルゴリズム？
+* Quantum Counting: 量子数え上げ
+* 人名：カタカナ？
