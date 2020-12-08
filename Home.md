@@ -12,3 +12,4 @@
 * introduction: はじめに？導入？
 * Qiskit textbook: Qiskitテキストブック
 * textbook: テキストブック
+* synthesis: 合成
