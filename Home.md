@@ -11,3 +11,4 @@
 * 人名：本文はカタカナ。参考文献は英文のまま。
 * introduction: はじめに？導入？
 * Qiskit textbook: Qiskitテキストブック
+* textbook: テキストブック
