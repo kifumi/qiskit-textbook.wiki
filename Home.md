@@ -3,7 +3,8 @@
 * exercise    練習問題
 * operation    演算
 * linear algebra    線形代数
-*「computer」などは「コンピューター」と「ー」をつける
+* computerなどは「コンピューター」と「ー」をつける
+* registerは「レジスター」
 * system: 量子力学やエネルギーの話は系で、違和感あったらシステム。デバイスやHWの話はシステム
 * superconducting: 超電導
 * classical solution: 古典アルゴリズム？
