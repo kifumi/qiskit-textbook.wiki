@@ -14,3 +14,4 @@
 * Qiskit textbook: Qiskitテキストブック
 * textbook: テキストブック
 * synthesis: 合成
+* randomized benchmarking: ランダマイズド・ベンチマーキング
