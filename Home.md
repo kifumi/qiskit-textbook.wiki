@@ -16,3 +16,4 @@
 * synthesis: 合成
 * randomized benchmarking: ランダマイズド・ベンチマーキング
 * global phase: グローバル位相
+* contents: 目次
